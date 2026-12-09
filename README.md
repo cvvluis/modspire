@@ -3,6 +3,7 @@
 
   <h1>Modspire</h1>
   <p><strong>Your Minecraft Java modpack studio.</strong><br>Search Modrinth, shape an idea, compare pack variants and export an installable <code>.mrpack</code>. Local-first. AI optional.</p>
+  <p><a href="https://discord.gg/TbBAy78t2a"><img alt="Join the Modspire Discord community" src="https://img.shields.io/badge/Join%20our%20Discord-353DAD?style=for-the-badge&amp;logo=discord&amp;logoColor=white" width="240"></a></p>
   <p>
     <a href="https://github.com/cvvluis/modspire/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/cvvluis/modspire?label=release&color=7ff0e4&style=flat-square"></a>
     <img alt="Windows" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-15263a?logo=windows&logoColor=white&style=flat-square">
